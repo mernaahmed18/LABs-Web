@@ -1,0 +1,123 @@
+<!doctype html>
+<html>
+    <head>
+<style>
+.outer{
+    border: solid 2px black;
+    background-color: grey;
+padding: 15px;
+    
+}
+.inner{
+    border: 1px black dashed; background-color: white;width: 50%;
+    margin-right: auto;margin-left: auto;
+    padding: 15px;
+
+}
+div{
+    width: 500px;
+    height: 500px;
+
+}
+.two{
+border: 2px black solid;
+padding: 10px;
+margin: 10px;
+float: right;
+width: 33%;
+}
+.bb{
+    border: 2px black solid;
+padding: 10px;
+margin: 10px;
+float: left;
+width: 33%;
+}
+/* p span.name{
+    color: red;
+}
+p > span.name{
+    color: rgb(2, 41, 41);
+} */
+/* h2+p{
+    color: aquamarine;
+}
+h2~p{
+    text-decoration: line-through;
+} */
+ input:focus{
+     background-color: yellow;
+  border: 1px solid green;
+}
+abbr::before{
+    content: "[";
+}
+abbr::after{
+    content: "]";
+}
+.container {
+position: relative; /* Establishes positioning context */
+border: 2px solid blue;
+padding: 10px;
+height: 150px;
+margin-top: 20px;
+}
+.box{
+    width: 100px;
+height: 50px;
+background-color: lightcoral;
+border: 1px solid black;
+text-align: center;
+line-height: 50px;
+}
+.absolute-box {
+position: absolute;
+top:5px ;
+bottom:5px ;
+background-color: lightskyblue;
+}
+.relative-box {
+position: relative;
+top: 10px;
+left: 30px;
+background-color: lightgreen;
+}
+
+</style>
+    </head>
+
+    <body>
+
+
+        <div class="container">
+I am the container (position: relative).
+<div class="box absolute-box">
+Absolute Box
+</div>
+<div class="box relative-box">
+Relative Box
+</div>
+I am more content in the container.
+</div>
+
+
+        <!-- <p><abbr>NASA</abbr> is responsible for the US space program.</p>
+        <form >
+            <input type="text" placeholder="click">
+            <label for="submit">submit</label>
+            <input type="submit">
+        </form>
+        <h1 >helo </h1>
+        <p>Move your mouse over this paragraph.</p> -->
+
+
+<!-- <h2>Title</h2>
+<p>This paragraph will be bold.</p>
+<p>This one will NOT be bold.</p>
+<h2>Title</h2>
+<p>This paragraph will be bold.</p>
+<div>Some text in a div.</div>
+<p>This paragraph will also be bold.</p> -->
+
+   </body>
+</html>

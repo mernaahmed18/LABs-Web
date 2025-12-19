@@ -1,0 +1,35 @@
+#min{
+    background-color: brown;
+   
+    min-width: 600px;
+}
+.overflow{
+    border: 5px dotted;
+    background-color: yellow;
+    color: black;
+    height: 200px;width: 200px;
+    overflow: scroll;
+    float: right;}
+h1{
+
+    border: blue solid 5px;
+ /* border-style: ;border-color: ;border-color: ; */
+ /* border-width: 15px 25px 35px 450px; */
+   padding: 15px;
+   /* height: 15px;
+   width: 160px; */
+   border-top: red 10px dotted ;
+   padding:  2px 3px 100px 150px;
+   margin:100px 75px 50px 25px  ;
+   border-style: inset;
+   float: right;
+
+   border-color: red blue aqua black;
+
+  
+}
+h2{
+    border: red solid 2px;
+    border-bottom:  green 4px dashed;
+    
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Title</title>
+  <style>
+    .container{
+        padding: 0%;
+        display: grid;
+        grid-template-columns: 1fr 3fr;
+        grid-template-rows:100px 200px 50px ;
+
+
+    }
+    .head{
+        grid-column: 1/-1;
+        padding: 30px;
+        text-align: center;
+        background-color: aqua;
+        color: white;
+        font-weight: bold;
+        font-size: 30px;
+    
+    }
+
+    .nav{
+        padding: 10px;
+        grid-row: 2/3;
+    }
+    .main{
+        padding: 10px;
+        background-color: gray;
+        line-height: 10px;
+    }
+    .footer{
+        color: white;
+        background-color: aqua;
+        text-align: center;
+        padding:30px;
+        grid-column: 1/-1;
+        font-weight: bold;
+
+    }
+
+  </style>
+</head>
+<body>
+    <div class="container">
+<header class="head">Title</header>
+<nav class="nav"><a href="#">Home</a><br>
+      <a href="#">Learn HTML</a><br>
+      <a href="#">About Us</a><br></nav>
+<main class="main"><h2>Home</h2>
+      <p>This is a home page.</p></main>
+<footer class="footer" >footer</footer>
+
+    </div>
+</body>
+</html>
